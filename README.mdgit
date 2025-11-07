@@ -1,0 +1,2 @@
+"# deploy-react-web"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/JHN-GBRL/deploy-react-web.gitgit push -u origin main
+"# deploy-react-web"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/JHN-GBRL/deploy-react-web.gitgit push -u origin main
